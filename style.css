@@ -1,0 +1,189 @@
+/* ===========================
+   RESET DASAR
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   BODY & BACKGROUND
+=========================== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+    background-color: #fff9c4;  /* kuning muda sebagai background utama */
+}
+
+/* ===========================
+   HEADER & NAV
+=========================== */
+header {
+    background-color: #4caf50;   /* hijau OSIS */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #388e3c;
+}
+
+/* ===========================
+   MAIN & SECTION
+=========================== */
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: #fffde7;   /* kuning lebih soft untuk section */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #4caf50;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Sekbid tombol */
+section button {
+    background-color: #fbc02d;   /* kuning tajam untuk tombol */
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+section button:hover {
+    background-color: #f9a825;
+}
+
+/* ===========================
+   ASPIRASI SECTION
+=========================== */
+#aspirasi {
+    background-color: #c8e6c9; /* hijau muda */
+    padding: 30px;
+    border-radius: 10px;
+    color: #333;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+#aspirasi h2 {
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+#aspirasi form input,
+#aspirasi form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#aspirasi form button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+#aspirasi form button:hover {
+    background-color: #388e3c;
+}
+
+/* Daftar aspirasi */
+#listAspirasi ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* ===========================
+   RESPONSIVE / HP
+=========================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    section {
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    section button,
+    #aspirasi form button {
+        width: 100%;
+        font-size: 16px;
+        padding: 12px;
+    }
+}

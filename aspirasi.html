@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirasi Siswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Aspirasi Siswa</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="aspirasi">
+        <h2>Kirim Aspirasi</h2>
+        <p>Isi ide, kritik, atau saranmu di bawah:</p>
+
+        <form id="formAspirasi">
+            <label for="nama">Nama (opsional):</label><br>
+            <input type="text" id="nama" name="nama" placeholder="Nama kamu"><br><br>
+
+            <label for="pesan">Aspirasi:</label><br>
+            <textarea id="pesan" name="pesan" placeholder="Tulis aspirasi kamu..." rows="4" required></textarea><br><br>
+
+            <button type="submit">Kirim</button>
+        </form>
+
+        <div id="listAspirasi">
+            <h3>Daftar Aspirasi:</h3>
+            <ul></ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 OSIS SMP
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
